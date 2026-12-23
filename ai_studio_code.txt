@@ -1,0 +1,7 @@
+portfolio/
+├── index.html
+├── styles.css
+├── script.js
+└── assets/
+    ├── hero-bg.png       <-- Save your 2nd uploaded image (dark network wave) here
+    └── ai-workflow.png   <-- Save your 1st uploaded image (isometric node diagram) here

@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mostafa Mahmoud Yehia | Electrical Engineer</title>
+  <meta
+    name="description"
+    content="Electrical engineer interested in cost estimation, tendering, and project management. Explore my engineering skills, selected projects, and AI tools."
+  />
+
+  <!-- Google Fonts: Manrope (Headings) & Inter (Body/Buttons) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Mostafa Mahmoud Yehia Home">
+        <span class="brand-mark" aria-hidden="true">MY</span>
+        <span class="brand-text">Mostafa Yehia</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle color theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img
+          src="assets/hero-bg.png"
+          alt=""
+          class="hero-bg-image"
+          onerror="this.style.display='none'"
+        />
+        <div class="hero-grid-overlay"></div>
+        <div class="hero-gradient-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Egypt • Infrastructure, MEP &amp; Industrial</span>
+        </div>
+
+        <p class="hero-name">Mostafa Mahmoud Yehia</p>
+
+        <h1 id="hero-heading" class="hero-title">
+          Electrical Engineer | Cost Estimation, Tendering &amp; Project Management
+        </h1>
+
+        <p class="hero-description">
+          I'm Mostafa Mahmoud Yehia, an electrical engineer with skills in MEP design, cost estimation, and engineering coordination.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/mostafa-mahmoud-yehia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+            </svg>
+            <span>Connect on LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Profile</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio card">
+            <p>
+              I'm an electrical engineer interested in cost estimation, tendering, and project management. My skills include AutoCAD, MEP systems design, and advanced Excel for quotation preparation and data analysis.
+            </p>
+            <p>
+              I've contributed to infrastructure, MEP, and industrial projects in Egypt. I enjoy solving engineering problems, coordinating with teams, and working with stakeholders.
+            </p>
+            <p>
+              After completing an AI training program, I'm exploring how AI tools can support everyday engineering tasks, research, and reporting.
+            </p>
+          </div>
+
+          <aside class="about-highlights">
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <h3 class="card-subtitle">Career Interests</h3>
+              <ul class="interest-list">
+                <li>Electrical Engineering</li>
+                <li>Cost Estimation</li>
+                <li>Tendering</li>
+                <li>Project Management</li>
+              </ul>
+            </div>
+
+            <div class="card highlight-card">
+              <div class="highlight-icon accent-copper" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.64 5.64l2.12 2.12m8.48 8.48l2.12 2.12M5.64 18.36l2.12-2.12m8.48-8.48l2.12-2.12"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <h3 class="card-subtitle">Learning Focus</h3>
+              <p class="card-note">
+                Applying practical AI training to streamline engineering workflows, technical research, data analysis, and structured reporting.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & AI Tools Section -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Tools</h2>
+          <p class="section-subtitle">
+            Core electrical engineering competencies, commercial estimation capabilities, and modern AI tools.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Engineering & Design -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </span>
+              <h3>Engineering &amp; Design</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Electrical Engineering</li>
+              <li class="tag">AutoCAD 2D and 3D</li>
+              <li class="tag">MEP Systems Design</li>
+            </ul>
+          </article>
+
+          <!-- Estimation & Commercial Skills -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon accent-copper" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                  <path d="M8 6h8M8 10h8M8 14h4M8 18h4M15 14v4"></path>
+                </svg>
+              </span>
+              <h3>Estimation &amp; Commercial Skills</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Cost Estimation</li>
+              <li class="tag">Quotation Preparation</li>
+              <li class="tag">Contract Negotiation</li>
+              <li class="tag">Vendor Relations</li>
+            </ul>
+          </article>
+
+          <!-- Coordination & Leadership -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <h3>Coordination &amp; Leadership</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Team Coordination</li>
+              <li class="tag">Cross-Functional Collaboration</li>
+              <li class="tag">Stakeholder Management</li>
+              <li class="tag">Analytical Problem-Solving</li>
+              <li class="tag">Decision-Making Under Pressure</li>
+            </ul>
+          </article>
+
+          <!-- Software & Data -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon accent-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M18 17V9M13 17V5M8 17v-3"></path>
+                </svg>
+              </span>
+              <h3>Software &amp; Data</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Microsoft Office Suite</li>
+              <li class="tag">Advanced Microsoft Excel</li>
+              <li class="tag">Data Analysis</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- AI Tools Panel -->
+        <div class="ai-panel card">
+          <div class="ai-panel-content">
+            <div class="ai-panel-header">
+              <span class="ai-pill">AI Training &amp; Practical Toolkit</span>
+              <h3>AI Tools for Engineering &amp; Reporting</h3>
+              <p>
+                Integrating practical AI tools across research, documentation, presentations, data analysis, and coding support.
+              </p>
+            </div>
+
+            <div class="ai-categories">
+              <div class="ai-group">
+                <h4>AI Assistants</h4>
+                <ul class="tag-list">
+                  <li class="tag tag-ai">ChatGPT</li>
+                  <li class="tag tag-ai">Microsoft Copilot</li>
+                  <li class="tag tag-ai">Google Gemini</li>
+                  <li class="tag tag-ai">Claude</li>
+                </ul>
+              </div>
+
+              <div class="ai-group">
+                <h4>Research</h4>
+                <ul class="tag-list">
+                  <li class="tag tag-ai">Perplexity AI</li>
+                </ul>
+              </div>
+
+              <div class="ai-group">
+                <h4>Design &amp; Presentations</h4>
+                <ul class="tag-list">
+                  <li class="tag tag-ai">Canva AI</li>
+                  <li class="tag tag-ai">Gamma AI</li>
+                </ul>
+              </div>
+
+              <div class="ai-group">
+                <h4>Business Intelligence &amp; Coding</h4>
+                <ul class="tag-list">
+                  <li class="tag tag-ai">Microsoft Power BI Copilot</li>
+                  <li class="tag tag-ai">GitHub Copilot</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-panel-visual" aria-hidden="true">
+            <img
+              src="assets/ai-workflow.png"
+              alt="Abstract technical diagram illustrating structured AI-assisted engineering workflows"
+              class="ai-visual-img"
+              onerror="this.style.display='none'"
+            />
+            <div class="ai-visual-fallback">
+              <div class="node-grid"></div>
+            </div>
+            <span class="visual-caption">Structured AI &amp; Data Workflow Concept</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+          <p class="section-subtitle">
+            Infrastructure and industrial facility projects contributed to in Egypt. Select any project to inspect its structured dossier.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar" role="group" aria-label="Filter selected projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+            All Projects
+          </button>
+          <button type="button" class="filter-btn" data-filter="Infrastructure" aria-pressed="false">
+            Infrastructure
+          </button>
+          <button type="button" class="filter-btn" data-filter="Industrial Facility" aria-pressed="false">
+            Industrial Facility
+          </button>
+        </div>
+
+        <!-- Featured Project Cards -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card" data-category="Infrastructure">
+            <div class="project-cover project-cover--infra" aria-hidden="true">
+              <div class="cover-blueprint"></div>
+              <span class="cover-code">PRJ-01 // INFRASTRUCTURE</span>
+              <svg class="cover-schematic" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="10" y="12" width="28" height="36" rx="2"></rect>
+                <rect x="46" y="12" width="28" height="36" rx="2"></rect>
+                <rect x="82" y="12" width="28" height="36" rx="2"></rect>
+                <path d="M38 30h8M74 30h8"></path>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Infrastructure</span>
+                <span class="project-location">El Gouna, Egypt</span>
+              </div>
+              <h3 class="project-title">Kamaran K4, K5 &amp; K6 Secondary Infrastructure</h3>
+              <p class="project-org">Orascom Development</p>
+              <p class="project-desc">
+                Secondary infrastructure project covering Kamaran K4, K5, and K6 in El Gouna.
+              </p>
+              <div class="project-tools">
+                <span class="tool-badge">Project Tools: Pending Confirmation</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn btn-outline view-details-btn" data-project-id="kamaran">
+                  <span>View Details</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-category="Infrastructure">
+            <div class="project-cover project-cover--mega" aria-hidden="true">
+              <div class="cover-blueprint"></div>
+              <span class="cover-code">PRJ-02 // INFRASTRUCTURE</span>
+              <svg class="cover-schematic" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.2">
+                <circle cx="30" cy="30" r="14"></circle>
+                <circle cx="90" cy="30" r="14"></circle>
+                <path d="M44 30h32M60 10v40"></path>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Infrastructure</span>
+                <span class="project-location">5th Settlement, Egypt</span>
+              </div>
+              <h3 class="project-title">Sarai Mega Infrastructure</h3>
+              <p class="project-org">Madinet Masr (MMHD)</p>
+              <p class="project-desc">
+                Infrastructure project at Sarai in the 5th Settlement.
+              </p>
+              <div class="project-tools">
+                <span class="tool-badge">Project Tools: Pending Confirmation</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn btn-outline view-details-btn" data-project-id="sarai">
+                  <span>View Details</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-category="Industrial Facility">
+            <div class="project-cover project-cover--industrial" aria-hidden="true">
+              <div class="cover-blueprint"></div>
+              <span class="cover-code">PRJ-03 // INDUSTRIAL</span>
+              <svg class="cover-schematic" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.2">
+                <path d="M16 48V24l22-10v10l22-10v10l22-10v34H16z"></path>
+                <path d="M28 48V34h12v14M58 48V34h12v14"></path>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Industrial Facility</span>
+                <span class="project-location">Badr City, Egypt</span>
+              </div>
+              <h3 class="project-title">Leoni Factory</h3>
+              <p class="project-org">Leoni</p>
+              <p class="project-desc">
+                Factory project in Badr City.
+              </p>
+              <div class="project-tools">
+                <span class="tool-badge">Project Tools: Pending Confirmation</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn btn-outline view-details-btn" data-project-id="leoni">
+                  <span>View Details</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Additional Projects Directory -->
+        <div class="additional-projects">
+          <div class="additional-header">
+            <h3>Additional Projects</h3>
+            <p>Additional engineering and infrastructure engagements across major developments in Egypt.</p>
+          </div>
+
+          <div class="additional-grid">
+            <div class="card additional-group">
+              <h4>Orascom Development</h4>
+              <div class="sub-location">
+                <h5>El Gouna, Egypt</h5>
+                <ul>
+                  <li>North Bay Infrastructure Project</li>
+                  <li>Secondary Infrastructure Package, Fanadir Seafront Project</li>
+                  <li>Shedwan Pocket Infrastructure Project</li>
+                </ul>
+              </div>
+              <div class="sub-location">
+                <h5>O West, 6th of October City, Egypt</h5>
+                <ul>
+                  <li>Execution of Hillside Infrastructure Project</li>
+                  <li>Tuban Project</li>
+                  <li>Fanadir Shore Project</li>
+                  <li>Core Project</li>
+                  <li>Club Yard Project</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="additional-column">
+              <div class="card additional-group">
+                <h4>Madinet Masr (MMHD)</h4>
+                <ul>
+                  <li>Zahw Assiut</li>
+                </ul>
+              </div>
+
+              <div class="card additional-group">
+                <h4>Palm Hills</h4>
+                <ul>
+                  <li>PX Lighting</li>
+                </ul>
+              </div>
+
+              <div class="card additional-group">
+                <h4>SODIC East</h4>
+                <ul>
+                  <li>SF-03 – Infrastructure MEP Works</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card card">
+          <div class="contact-grid-bg" aria-hidden="true"></div>
+          <div class="contact-content">
+            <span class="section-eyebrow">Contact</span>
+            <h2 id="contact-heading" class="section-title">Let's Connect</h2>
+            <p class="contact-text">
+              I'm open to professional connections and career opportunities in electrical engineering, cost estimation, tendering, and project management.
+            </p>
+            <div class="contact-actions">
+              <a
+                href="https://www.linkedin.com/in/mostafa-mahmoud-yehia"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+                <span>Connect on LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-copy">&copy; Mostafa Mahmoud Yehia</p>
+        <p class="footer-role">Electrical Engineer</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a
+          href="https://www.linkedin.com/in/mostafa-mahmoud-yehia"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+          aria-label="Mostafa Mahmoud Yehia on LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <div class="modal-meta">
+            <span class="project-category" id="modal-category"></span>
+            <span class="project-location" id="modal-location"></span>
+          </div>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p class="modal-org" id="modal-org"></p>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close project details"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-overview">
+          <h3>Project Overview</h3>
+          <p id="modal-overview"></p>
+        </div>
+
+        <div class="modal-review-banner" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 8v4M12 16h.01"></path>
+          </svg>
+          <span>Project-specific responsibilities and results below are marked for review until confirmed.</span>
+        </div>
+
+        <div class="modal-sections">
+          <div class="modal-section-item">
+            <h4>My Role</h4>
+            <p id="modal-role" class="pending-text"></p>
+          </div>
+          <div class="modal-section-item">
+            <h4>Problem Statement</h4>
+            <p id="modal-problem" class="pending-text"></p>
+          </div>
+          <div class="modal-section-item">
+            <h4>Objective</h4>
+            <p id="modal-objective" class="pending-text"></p>
+          </div>
+          <div class="modal-section-item">
+            <h4>Implementation Process</h4>
+            <p id="modal-implementation" class="pending-text"></p>
+          </div>
+          <div class="modal-section-item">
+            <h4>Tools Used</h4>
+            <p id="modal-tools" class="pending-text"></p>
+          </div>
+          <div class="modal-section-item">
+            <h4>Actual Outcome</h4>
+            <p id="modal-outcome" class="pending-text"></p>
+          </div>
+          <div class="modal-section-item modal-section-full">
+            <h4>Lessons Learned</h4>
+            <p id="modal-lessons" class="pending-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modal-close-btn">Close Dossier</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
